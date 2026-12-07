@@ -101,6 +101,46 @@ p {
     background-color: #ca5101b9;
 }
 
+/* 小标题 */
+.content > p:first-child {
+    color: #ec353d;
+    font-family: Arial, sans-serif;
+    font-size: 14px;
+    font-weight: 600;
+    letter-spacing: 4px;
+    text-transform: uppercase;
+}
+
+/* 主标题 */
+.content h1 {
+    font-family: Georgia, 'Times New Roman', serif;
+    font-size: clamp(36px, 5vw, 76px);
+    font-weight: 400;
+    letter-spacing: 0.12em;
+    line-height: 1.05;
+    color: white;
+}
+
+/* REALITY 单独着色 */
+.content h1 span {
+    color: #ec353d;
+}
+
+/* 副标题 */
+.content > p:nth-of-type(2) {
+    font-family: Arial, sans-serif;
+    font-size: 17px;
+    color: #b0b5bb;
+    letter-spacing: 3px;
+}
+
+/* 按钮文字 */
+.content .project-btn {
+    font-family: Arial, sans-serif;
+    font-size: 12px;
+    letter-spacing: 3px;
+}
+
 @keyframes fadeInUp {
     from {
         opacity: 0;
